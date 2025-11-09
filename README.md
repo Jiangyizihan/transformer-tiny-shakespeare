@@ -1,4 +1,4 @@
-# TinyShakespeare Encoder–Decoder Transformer (from scratch)
+# TinyShakespeare Encoder–Decoder Transformer 
 
 This repo provides a **from-scratch Encoder–Decoder Transformer** trained on the **Tiny Shakespeare** dataset.
 It includes stability tricks (AdamW, label smoothing, warmup+cosine LR, gradient clipping, AMP),
