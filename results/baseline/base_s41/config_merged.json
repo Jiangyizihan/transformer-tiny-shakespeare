@@ -1,0 +1,32 @@
+{
+  "d_model": 256,
+  "n_heads": 4,
+  "d_ff": 1024,
+  "num_encoder_layers": 4,
+  "num_decoder_layers": 4,
+  "dropout": 0.1,
+  "max_len": 512,
+  "positional_encoding": "sinusoidal",
+  "seq_len": 128,
+  "stride": 128,
+  "lowercase": false,
+  "epochs": 10,
+  "batch_size": 64,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "betas": [
+    0.9,
+    0.98
+  ],
+  "eps": 1e-09,
+  "label_smoothing": 0.1,
+  "grad_clip": 1.0,
+  "warmup_steps": 500,
+  "cosine_min_lr": 1e-05,
+  "amp": true,
+  "num_workers": 2,
+  "eval_every_steps": 500,
+  "exp_name": "exp_base",
+  "output_dir": "results/baseline/base_s41",
+  "save_every_epochs": 1
+}

@@ -1,0 +1,31 @@
+# Small model for quick debugging
+d_model: 128
+n_heads: 2
+d_ff: 512
+num_encoder_layers: 2
+num_decoder_layers: 2
+dropout: 0.1
+max_len: 256
+positional_encoding: sinusoidal
+
+seq_len: 96
+stride: 96
+lowercase: false
+
+epochs: 2
+batch_size: 64
+lr: 4.0e-4
+weight_decay: 0.01
+betas: [0.9, 0.98]
+eps: 1.0e-9
+label_smoothing: 0.1
+grad_clip: 1.0
+warmup_steps: 100
+cosine_min_lr: 1.0e-5
+amp: true
+num_workers: 2
+eval_every_steps: 200
+
+exp_name: debug_small
+output_dir: results/debug_small
+save_every_epochs: 1
